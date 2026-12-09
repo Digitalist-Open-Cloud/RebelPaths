@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+
+- Requires Matomo 6.
+
 ## [5.1.0] - 2026-11-26
 
 ### Added
