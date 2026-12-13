@@ -1,0 +1,44 @@
+publiccodeYmlVersion: "0"
+
+name: "Rebel Paths"
+url: "https://github.com/Digitalist-Open-Cloud/RebelPaths"
+platforms:
+  - web
+categories:
+  - data-analytics
+developmentStatus: stable
+softwareType: addon
+
+organisation:
+  uri: "https://digitalist.cloud"
+  name: Digitalist Open Cloud
+
+description:
+  en:
+    shortDescription: "Shows the paths visits take through a website: which pages they go to, step by step, and where they leave."
+    longDescription: |
+      Rebel Paths is a plugin for Matomo that shows the page visits start on, the pages they
+      go to next and where they leave. It has a list of the most common whole paths, a flow
+      diagram with a column for each step, and a step explorer where you pick a page and see
+      where its visits went. It needs no change to the tracking code.
+    features:
+      - "The most common paths through a website"
+      - "A flow diagram of where visits go next"
+      - "A step explorer, up to five steps"
+      - "Paths by page address or page title"
+      - "Uses the data Matomo already has"
+
+legal:
+  license: GPL-3.0-or-later
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Digitalist Open Cloud
+      email: cloud@digitalist.com
+
+localisation:
+  localisationReady: true
+  availableLanguages:
+    - en
+    - sv
